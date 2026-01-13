@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Routes Engine</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <span class="loader"></span>
+    <span class="fullscreen-require d-none">
+        <div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" fill="currentColor" class="bi bi-aspect-ratio" viewBox="0 0 16 16">
+                <path d="M0 3.5A1.5 1.5 0 0 1 1.5 2h13A1.5 1.5 0 0 1 16 3.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 12.5v-9zM1.5 3a.5.5 0 0 0-.5.5v9a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5h-13z"/>
+                <path d="M2 4.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1H3v2.5a.5.5 0 0 1-1 0v-3zm12 7a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1 0-1H13V8.5a.5.5 0 0 1 1 0v3z"/>
+            </svg>
+            <span>Откройте окно на весь экран</span>
+        </div>
+    </span>
+    <div class="sidebar">
+        <h1><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-pin-map-fill" viewBox="0 0 16 16" style="margin: 2px 15px -2px -5px">
+            <path fill-rule="evenodd" d="M3.1 11.2a.5.5 0 0 1 .4-.2H6a.5.5 0 0 1 0 1H3.75L1.5 15h13l-2.25-3H10a.5.5 0 0 1 0-1h2.5a.5.5 0 0 1 .4.2l3 4a.5.5 0 0 1-.4.8H.5a.5.5 0 0 1-.4-.8l3-4z"/>
+            <path fill-rule="evenodd" d="M4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999z"/>
+        </svg>Точки маршрута:</h1>
+        <div class="points"></div>
+    </div>
+    <div class="main">
+        <header>
+            <span class="logo">Routes <span>Engine</span></span>
+            <div>
+                <a href="">Инструкция</a>
+                <a href="table.html">Таблица</a>
+                <a href="" id="routeUrl" target="_blank">Маршрут</a>
+            </div>
+        </header>
+        <div class="point-block">
+            <img src="" alt="">
+            <div><br>
+                <span class="title">Характеристики:</span>
+                <br><br>
+                <span><b>Долгота:</b> <span id="coord1"></span></span>
+                <span><b>Широта:</b> <span id="coord2"></span></span>
+                <br>
+                <span><b>Порядковый номер:</b> <span id="id"></span></span>
+                <span><b>Адрес:</b> <span id="address"></span></span>
+                <span><b>Тип точки:</b> <span id="type"></span></span>
+                <span><b>Коробки:</b> <span id="boxes"></span></span>
+                <br>
+                <span style="color: #999">// Если точка на изображении<br>
+                    определена неверно, укажите<br>точный адрес из приложения
+                    <br><b>Яндекс Карты</b>.</span>
+            </div>
+        </div>
+        <footer>
+            <div>
+                <button style="margin-right: 15px" onclick="RadioMinus()"><</button>
+                <span id="index">1</span>
+                <button style="margin-left: 15px" onclick="RadioPlus()">></button>
+            </div>
+            <a href="" target="_blank">Открыть в Яндекс Картах</a>
+        </footer>
+    </div>
+    <script src="js/script.js"></script>
+    <script type="text/javascript" src="/eel.js"></script>
+</body>
+</html>
