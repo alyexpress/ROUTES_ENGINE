@@ -75,7 +75,7 @@ https://developer.chrome.com/docs/chromedriver/downloads?hl=ru).
 телефоне. В нем хранится как таблица точек, так и ссылка на Яндекс Карты.
 Если пропустить это поле таблица не будет сохранена.
 
-# Глава 3. Приложение с веб-интерфейсом
+## Глава 3. Приложение с веб-интерфейсом
 **Приложение с веб-интерфейсом** – это полноценная программа, которая
 поможет не только построить маршрут, но и проанализировать его корректность.
 Используется минималистичный и понятный веб-интерфейс.
@@ -91,4 +91,4 @@ https://developer.chrome.com/docs/chromedriver/downloads?hl=ru).
 - Для **Windows**: ``python main.py --clear``
 - Для **Linux / MacOS**: ``python3 main.py --clear``
 
-2026 © AlyExpress™
+<div style="text-align: center">2026 © AlyExpress™</div>
