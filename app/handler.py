@@ -7,12 +7,12 @@ from app.config import OUTPUT_FILE, HTMLDATA_DIR
 
 
 class Handler:
-    COUNT = 4
 
-    def __init__(self, filename):
+    def __init__(self, filename, COUNT):
         self.workbook = load_workbook(filename)
         self.sheet = self.workbook.active
         self.headers, self.data = [], []
+        self.COUNT = COUNT
         for row in self.sheet.iter_rows(min_row=1, values_only=True):
             if not any(row): break
             if not self.headers:

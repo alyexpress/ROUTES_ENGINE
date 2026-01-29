@@ -9,15 +9,15 @@ import eel, base64
 
 
 @eel.expose
-def chooseFile(filename, data) -> bool:
+def chooseFile(filename, data, count) -> bool:
     data, path = data.split("base64,")[1], join(HTMLDATA_DIR, filename)
     with open(path, "wb") as file: file.write(base64.b64decode(data))
-    handler, parser = Handler(path), None
+    handler, parser = Handler(path, int(count)), None
     routes = handler.get_routes()
     for _ in range(3):
-        try: parser = Parser(routes)
+        try: parser = Parser(routes, int(count))
         except: continue
-        finally: break
+        else: break
     if parser is None: raise Exception("Parsing Error")
     get_pics(parser.coords)
     json_data, coords_route = {"points": []}, []

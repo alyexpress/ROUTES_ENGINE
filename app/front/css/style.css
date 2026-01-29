@@ -298,6 +298,27 @@ span.long-loader > span {
     margin-right: 40px;
 }
 
+.main > .start-hero p {
+    display: block;
+    font-size: 24px;
+    width: 550px;
+}
+
+.main > .start-hero label:has(input[type=number]) {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.main > .start-hero input[type=number] {
+    font-size: 20px;
+    outline: none;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 5px 10px;
+    width: 50px;
+}
+
 .btn {
     text-decoration: none;
     color: black;

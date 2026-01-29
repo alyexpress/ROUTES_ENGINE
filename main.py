@@ -27,9 +27,10 @@ if __name__ == "__main__":
         print("Кэш успешно очищен!")
     elif len(argv) == 2 and argv[1] in ["lite", "--lite"]:
         input_file = input("Входные данные (Путь к Excel файлу): ")
-        handler = Handler(input_file)
+        count = int(input("Сколько коробок может вместить автомобиль: "))
+        handler = Handler(input_file, count)
         routes = handler.get_routes()
-        parser = Parser(routes)
+        parser = Parser(routes, count)
         groups = [[z for y in x.values() for z in y] for _, x in routes][::-1]
         table = PrettyTable("# Тип Адрес Коробки".split())
         table.border, table.align = False, "l"

@@ -1,6 +1,6 @@
 # SETTINGS
 PROJECT_NAME = "RoutesEngine"
-DEBUG_MODE = True
+DEBUG_MODE = False
 
 # FILES & DIRS
 INPUT_FILE = "test.xlsx"

@@ -12,7 +12,6 @@ import logging
 
 class Parser:
     URL = "https://yandex.ru/maps/?mode=routes&rtext=&rtt=auto"
-    COUNT = 4
 
     logging.basicConfig(filename=LOGGING_FILE, level=logging.DEBUG,
         format='%(asctime)s [%(levelname)s]: %(message)s', filemode='w')
@@ -23,7 +22,7 @@ class Parser:
         console_handler.setFormatter(formatter)
         logger.addHandler(console_handler)
 
-    def __init__(self, routes):
+    def __init__(self, routes, COUNT):
         self.logger.info("DEBUG MODE ON, WARNINGS WILL BE DISPLAYED")
         progress = Progress()
         progress.start()
@@ -127,7 +126,7 @@ class Parser:
                             points.remove(p)
                         self.queue.append(tuple(point))
                         count -= len(point[1])
-                        if self.COUNT - count >= next_count >= 0:
+                        if COUNT - count >= next_count >= 0:
                             remaining_points = points.copy()
                             break
             self.driver.execute_script("document.clearButtons[0].click();" * (len(addresses) - 1) + "document.clearButtons[1].click();")

@@ -29,10 +29,11 @@ window.onresize = function () {
 dropFile.onchange = async function () {
     longLoader.classList.remove("d-none")
     const file = dropFile.files[0]
+    let count = document.querySelector("input[type=number]").value
     const reader = new FileReader()
     reader.onload = async function (e) {
         const content = e.target.result
-        let response = await eel.chooseFile(file.name, content)()
+        let response = await eel.chooseFile(file.name, content, count)()
         if (response) window.location.href = "index.html"
     }
     reader.readAsDataURL(file)
